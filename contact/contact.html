@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - FEMULIÈGE</title>
+    <link rel="stylesheet" href="../global.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+    <nav>
+      <h1>FEMULIÈGE</h1>
+      <ul>
+        <li><a href="../index.html" >Accueil</a></li>
+        <li><a href="../artiste/artiste.html">Artistes</a></li>
+        <li><a href="../prestations/prestations.html">Prestations</a></li>
+        <li><a href="../contact/contact.html" class="active">Contacts</a></li>
+      </ul>
+      
+        <a href="../connexion/connexion.html"><button>Connexion</button></a>
+        <a href="../inscription/inscription.html"><button>Inscription</button></a>
+      
+    </nav>
+  </header>
+
+    <main>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Contactez-nous</h2>
+                <p>Une question, une suggestion ou besoin d'informations ? Notre équipe est à votre écoute.</p>
+
+                <div class="contact-details">
+                    <div class="contact-item">
+    <div class="contact-item-icon">
+        <i class="fa-solid fa-location-dot"></i>
+    </div>
+    <div class="contact-item-content">
+        <h3>Adresse</h3>
+        <p>Place du XX Août<br>4000 Liège, Belgique</p>
+    </div>
+</div>
+
+<div class="contact-item">
+    <div class="contact-item-icon">
+        <i class="fa-solid fa-envelope"></i>
+    </div>
+    <div class="contact-item-content">
+        <h3>E-mail</h3>
+        <p><a href="mailto:contact@femuliege.be">contact@femuliege.be</a></p>
+    </div>
+</div>
+
+<div class="contact-item">
+    <div class="contact-item-icon">
+        <i class="fa-solid fa-phone"></i>
+    </div>
+    <div class="contact-item-content">
+        <h3>Téléphone</h3>
+        <p><a href="tel:+3242000000">+32 4 200 00 00</a></p>
+    </div>
+</div>
+
+<div class="contact-item">
+    <div class="contact-item-icon">
+        <i class="fa-solid fa-clock"></i>
+    </div>
+    <div class="contact-item-content">
+        <h3>Horaires</h3>
+        <p>Lun - Ven : 9h - 18h<br>Sam - Dim : Fermé</p>
+    </div>
+</div>
+
+
+                   
+                </div>
+            </div>
+
+            <div class="form-container">
+                <h2>Envoyez-nous un message</h2>
+                <p>Remplissez le formulaire ci-dessous</p>
+
+                <form action="#" method="post">
+                    <div class="form-group">
+                        <label for="nom">Nom complet <span>*</span></label>
+                        <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Adresse e-mail <span>*</span></label>
+                        <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="sujet">Sujet <span>*</span></label>
+                        <input type="text" id="sujet" name="sujet" placeholder="Objet de votre message" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message <span>*</span></label>
+                        <textarea id="message" name="message" placeholder="Votre message..." required></textarea>
+                    </div>
+
+                    <button type="submit">Envoyer le message</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2025 Festival des musiques urbaines de Liège</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,428 @@
+/* Main content */
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+/* Section principale */
+section {
+  background-color: #2c2c2c;
+  border-radius: 12px;
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Bouton retour */
+.back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #acaba9;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.6rem 1.2rem;
+  border: 2px solid #75706f;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  margin-bottom: 2rem;
+}
+
+.back-button:hover {
+  color: #eaeaea;
+  border-color: #ffd700;
+  transform: translateX(-5px);
+}
+
+.back-button::before {
+  content: "←";
+  transition: transform 0.3s ease;
+}
+
+.back-button:hover::before {
+  transform: translateX(-5px);
+}
+
+/* Header de l'artiste */
+.artist-header {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 3rem;
+  align-items: start;
+  margin-bottom: 3rem;
+}
+
+.artist-image-container {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+
+.artist-image {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.artist-image-container:hover .artist-image {
+  transform: scale(1.05);
+}
+
+/* Badge genre */
+.artist-genre-badge {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  background-color: rgba(255, 215, 0, 0.95);
+  color: #121212;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  backdrop-filter: blur(10px);
+}
+
+/* Informations de l'artiste */
+.artist-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.artist-info h1 {
+  color: #ffd700;
+  font-size: 3rem;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  line-height: 1.2;
+}
+
+.artist-subtitle {
+  color: #acaba9;
+  font-size: 1.2rem;
+  font-style: italic;
+  margin: 0;
+}
+
+.artist-stats {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.stat-value {
+  color: #ffd700;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.stat-label {
+  color: #75706f;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Réseaux sociaux */
+.social-links {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  background-color: #121212;
+  color: #eaeaea;
+  text-decoration: none;
+  border-radius: 50%;
+  font-size: 1.3rem;
+  transition: all 0.3s ease;
+  border: 2px solid #75706f;
+}
+
+.social-link:hover {
+  background-color: #ffd700;
+  color: #121212;
+  border-color: #ffd700;
+  transform: translateY(-3px);
+}
+
+/* Section biographie */
+.biography-section h2,
+.prestations-section h2 {
+  color: #ffd700;
+  font-size: 1.8rem;
+  margin: 0 0 1.5rem 0;
+  border-bottom: 3px solid #75706f;
+  padding-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.biography-text {
+  color: #acaba9;
+  line-height: 1.8;
+  font-size: 1.05rem;
+  margin-bottom: 1rem;
+}
+
+.biography-text:last-child {
+  margin-bottom: 0;
+}
+
+/* Liste des prestations de l'artiste */
+.prestations-list {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.prestation-item {
+  background-color: #121212;
+  border-radius: 8px;
+  padding: 1.5rem;
+  display: grid;
+  grid-template-columns: 150px 1fr auto;
+  gap: 1.5rem;
+  align-items: center;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid transparent;
+}
+
+.prestation-item:hover {
+  transform: translateX(5px);
+  border-color: #75706f;
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.1);
+}
+
+.prestation-thumbnail {
+  width: 150px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 6px;
+  transition: transform 0.3s ease;
+}
+
+.prestation-item:hover .prestation-thumbnail {
+  transform: scale(1.05);
+}
+
+.prestation-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.prestation-details h3 {
+  color: #eaeaea;
+  font-size: 1.2rem;
+  margin: 0;
+  transition: color 0.3s ease;
+}
+
+.prestation-item:hover .prestation-details h3 {
+  color: #ffd700;
+}
+
+.prestation-category {
+  display: inline-block;
+  background-color: #75706f;
+  color: #eaeaea;
+  padding: 0.3rem 0.8rem;
+  border-radius: 15px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  width: fit-content;
+}
+
+.prestation-description {
+  color: #75706f;
+  font-size: 0.9rem;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Informations de programmation dans la liste */
+.prestation-schedule-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  text-align: right;
+  min-width: 150px;
+}
+
+.schedule-badge {
+  background-color: #ffd700;
+  color: #121212;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+.schedule-time,
+.schedule-scene {
+  color: #acaba9;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.4rem;
+}
+
+.schedule-time::before {
+  content: "🕐";
+}
+
+.schedule-scene::before {
+  content: "🎭";
+}
+
+/* Prestation non programmée */
+.prestation-item.not-scheduled .prestation-schedule-info {
+  opacity: 0.5;
+}
+
+.not-scheduled-badge {
+  background-color: #75706f;
+  color: #eaeaea;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+/* Message si aucune prestation */
+.no-prestations {
+  text-align: center;
+  padding: 3rem;
+  color: #acaba9;
+}
+
+.no-prestations p {
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+/* Bouton voir toutes les prestations */
+.view-all-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #ffd700;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.8rem 1.5rem;
+  background-color: #121212;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+}
+
+.view-all-link:hover {
+  background-color: #ffd700;
+  color: #121212;
+  transform: translateX(5px);
+}
+
+.view-all-link::after {
+  content: "→";
+  transition: transform 0.3s ease;
+}
+
+.view-all-link:hover::after {
+  transform: translateX(5px);
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+  .artist-header {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .artist-image-container {
+    max-width: 400px;
+    margin: 0 auto;
+  }
+  
+  .artist-info h1 {
+    font-size: 2.5rem;
+  }
+  
+  .prestation-item {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .prestation-schedule-info {
+    text-align: left;
+  }
+  
+  .schedule-time,
+  .schedule-scene {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  section {
+    padding: 1.5rem;
+  }
+  
+  .artist-info h1 {
+    font-size: 2rem;
+  }
+  
+  .artist-stats {
+    gap: 1rem;
+  }
+  
+  .stat-value {
+    font-size: 1.5rem;
+  }
+  
+  .prestation-thumbnail {
+    width: 100%;
+    height: 150px;
+  }
+}

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prestations - FEMULIÈGE</title>
+    <link rel="stylesheet" href="../global.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>FEMULIÈGE</h1>
+            <ul>
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="../artiste/artiste.html">Artistes</a></li>
+                <li><a href="../prestations/prestations.html" class="active">Prestations</a></li>
+                <li><a href="../contact/contact.html">Contacts</a></li>
+            </ul>
+            
+                <a href="../connexion/connexion.html"><button>Connexion</button></a>
+                <a href="../inscription/inscription.html"><button>Inscription</button></a>
+            
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Catalogue des Prestations</h2>
+
+            <!-- Formulaire de recherche et filtres -->
+            <form class="filter-form">
+                <div class="form-group">
+                    <label for="search">Recherche par mot-clé</label>
+                    <input type="text" id="search" name="search" placeholder="Rechercher une prestation...">
+                </div>
+
+                <div class="form-group">
+                    <label for="artiste">Filtrer par artiste</label>
+                    <select id="artiste" name="artiste">
+                        <option value="">Tous les artistes</option>
+                        <option value="kendrick">Kendrick Lamar</option>
+                        <option value="tyler">Tyler, the Creator</option>
+                        <option value="damso">Damso</option>
+                        <option value="angele">Angèle</option>
+                        <option value="hamza">Hamza</option>
+                        <option value="tiakola">Tiakola</option>
+                        <option value="gazo">Gazo</option>
+                        <option value="lous">Lous and the Yakuza</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="categorie">Filtrer par catégorie</label>
+                    <select id="categorie" name="categorie">
+                        <option value="">Toutes les catégories</option>
+                        <option value="concert">Concert</option>
+                        <option value="dj-set">DJ Set</option>
+                        <option value="showcase">Showcase</option>
+                        <option value="meet-greet">Meet & Greet</option>
+                        <option value="masterclass">Masterclass</option>
+                    </select>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="programmee" name="programmee">
+                    <label for="programmee">Afficher uniquement les prestations programmées</label>
+                </div>
+            </form>
+
+    
+            <!-- Galerie de prestations -->
+            <div class="prestations-grid">
+                <!-- Prestation 1 - Programmée -->
+                <a href="prestation-detail.html" class="prestation-card">
+                    <span class="badge-programmee">Programmée</span>
+                    <img src="img/kendrick-concert.jpg" alt="Concert Kendrick Lamar" class="prestation-image">
+                    <div class="prestation-content">
+                        <h3 class="prestation-title">The Big Steppers Tour</h3>
+                        <p class="prestation-artist">Kendrick Lamar</p>
+                        <div class="prestation-schedule">
+                            <p class="prestation-time">22h30</p>
+                            <p class="prestation-scene">Scène du Central</p>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Prestation 2 - Programmée -->
+                <a href="prestation-detail.html" class="prestation-card">
+                    <span class="badge-programmee">Programmée</span>
+                    <img src="img/tyler-concert.jpg" alt="Concert Tyler" class="prestation-image">
+                    <div class="prestation-content">
+                        <h3 class="prestation-title">CHROMAKOPIA Live</h3>
+                        <p class="prestation-artist">Tyler, the Creator</p>
+                        <div class="prestation-schedule">
+                            <p class="prestation-time">23h15</p>
+                            <p class="prestation-scene">Scène Urbaine</p>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Prestation 3 - Programmée -->
+                <a href="prestation-detail.html" class="prestation-card">
+                    <span class="badge-programmee">Programmée</span>
+                    <img src="img/damso-concert.jpg" alt="Concert Damso" class="prestation-image">
+                    <div class="prestation-content">
+                        <h3 class="prestation-title">J'ai menti Tour</h3>
+                        <p class="prestation-artist">Damso</p>
+                        <div class="prestation-schedule">
+                            <p class="prestation-time">21h45</p>
+                            <p class="prestation-scene">Scène du Central</p>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Prestation 4 - Non programmée -->
+                <a href="prestation-detail.html" class="prestation-card">
+                    <img src="img/angele-meet.jpg" alt="Meet & Greet Angèle" class="prestation-image">
+                    <div class="prestation-content">
+                        <h3 class="prestation-title">Rencontre exclusive</h3>
+                        <p class="prestation-artist">Angèle</p>
+                    </div>
+                </a>
+
+                <!-- Prestation 5 - Programmée -->
+                <a href="prestation-detail.html" class="prestation-card">
+                    <span class="badge-programmee">Programmée</span>
+                    <img src="img/hamza-concert.jpg" alt="Concert Hamza" class="prestation-image">
+                    <div class="prestation-content">
+                        <h3 class="prestation-title">Santa Sauce Live</h3>
+                        <p class="prestation-artist">Hamza</p>
+                        <div class="prestation-schedule">
+                            <p class="prestation-time">21h45</p>
+                            <p class="prestation-scene">Scène Urbaine</p>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Prestation 6 - Non programmée -->
+                <a href="prestation-detail.html" class="prestation-card">
+                    <img src="img/tyler-masterclass.jpg" alt="Masterclass Tyler" class="prestation-image">
+                    <div class="prestation-content">
+                        <h3 class="prestation-title">Production Masterclass</h3>
+                        <p class="prestation-artist">Tyler, the Creator</p>
+                    </div>
+                </a>
+
+                <!-- Prestation 7 - Programmée -->
+                <a href="prestation-detail.html" class="prestation-card">
+                    <span class="badge-programmee">Programmée</span>
+                    <img src="img/tiakola-concert.jpg" alt="Concert Tiakola" class="prestation-image">
+                    <div class="prestation-content">
+                        <h3 class="prestation-title">Mélo Tour</h3>
+                        <p class="prestation-artist">Tiakola</p>
+                        <div class="prestation-schedule">
+                            <p class="prestation-time">18h00</p>
+                            <p class="prestation-scene">Scène du Central</p>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Prestation 8 - Non programmée -->
+                <a href="prestation-detail.html" class="prestation-card">
+                    <img src="img/damso-showcase.jpg" alt="Showcase Damso" class="prestation-image">
+                    <div class="prestation-content">
+                        <h3 class="prestation-title">Showcase acoustique</h3>
+                        <p class="prestation-artist">Damso</p>
+                    </div>
+                </a>
+
+                <!-- Prestation 9 - Programmée -->
+                <a href="prestation-detail.html" class="prestation-card">
+                    <span class="badge-programmee">Programmée</span>
+                    <img src="img/lous-concert.jpg" alt="Concert Lous" class="prestation-image">
+                    <div class="prestation-content">
+                        <h3 class="prestation-title">Gore Live Session</h3>
+                        <p class="prestation-artist">Lous and the Yakuza</p>
+                        <div class="prestation-schedule">
+                            <p class="prestation-time">22h30</p>
+                            <p class="prestation-scene">Scène Underground</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Festival des musiques urbaines de Liège</p>
+    </footer>
+</body>
+</html>

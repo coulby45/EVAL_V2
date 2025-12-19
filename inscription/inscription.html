@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription - FEMULIÈGE</title>
+    <link rel="stylesheet" href="../global.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+    <nav>
+      <h1>FEMULIÈGE</h1>
+      <ul>
+        <li><a href="../index.html" >Accueil</a></li>
+        <li><a href="../artiste/artiste.html">Artistes</a></li>
+        <li><a href="../prestations/prestations.html">Prestations</a></li>
+        <li><a href="../contact/contact.html">Contacts</a></li>
+      </ul>
+      
+        <a href="../connexion/connexion.html" ><button>Connexion</button></a>
+        <a href="../inscription/inscription.html"><button class="active">Inscription</button></a>
+      
+    </nav>
+  </header>
+
+    <main>
+        <div class="form-container">
+            <h2>Inscription</h2>
+            <p>Créez votre compte pour profiter de toutes les fonctionnalités</p>
+
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="nom">Nom <span>*</span></label>
+                    <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="prenom">Prénom <span>*</span></label>
+                    <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Adresse e-mail <span>*</span></label>
+                    <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="tel">Téléphone</label>
+                    <input type="tel" id="tel" name="tel" placeholder="+32 4XX XX XX XX">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Mot de passe <span>*</span></label>
+                    <input type="password" id="password" name="password" placeholder="••••••••" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirm-password">Confirmer le mot de passe <span>*</span></label>
+                    <input type="password" id="confirm-password" name="confirm-password" placeholder="••••••••" required>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    <label for="newsletter">Je souhaite recevoir la newsletter du festival</label>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">J'accepte les conditions d'utilisation <span>*</span></label>
+                </div>
+
+                <button type="submit">Créer mon compte</button>
+            </form>
+
+            <div class="form-footer">
+                <p>Vous avez déjà un compte ? <a href="../connexion/connexion.html">Se connecter</a></p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2025 Festival des musiques urbaines de Liège</p>
+    </footer>
+</body>
+</html>
